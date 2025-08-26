@@ -1,0 +1,7 @@
+# Ignore creds and build 
+*.env 
+*credentials*.json 
+*.pem 
+__pycache__/ 
+.venv/ 
+venv/ 
